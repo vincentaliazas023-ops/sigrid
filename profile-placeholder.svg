@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700">
+<rect width="600" height="700" rx="36" fill="#f9dce7"/>
+<circle cx="300" cy="250" r="118" fill="#e9a9bf"/>
+<path d="M115 660c12-155 83-235 185-235s173 80 185 235" fill="#c96f91"/>
+<path d="M185 238c0-106 53-167 119-167 88 0 135 67 135 164-30-30-65-47-104-52-54 48-105 60-150 55z" fill="#583c4b"/>
+<circle cx="260" cy="265" r="9" fill="#583c4b"/><circle cx="340" cy="265" r="9" fill="#583c4b"/>
+<path d="M270 315q30 24 60 0" fill="none" stroke="#9b526e" stroke-width="8" stroke-linecap="round"/>
+<text x="300" y="610" text-anchor="middle" font-family="Arial" font-size="26" fill="#fff">YOUR PHOTO HERE</text>
+</svg>
